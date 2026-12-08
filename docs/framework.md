@@ -480,3 +480,35 @@ Greenfield development still requires land, financing, lawful approvals, environ
 ### Revision note — v0.6
 
 Added greenfield urban development, evolutionary experimentation, demand-led adoption through housing, and AI proposals on modularity, demonstration, exit rights and evaluation. Prior sections retained.
+
+## 16. Custodial cities and robotic heritage villages
+
+Advanced technology can preserve historical environments rather than replace them. Depopulated Italian villages, including municipalities offering symbolic one-euro houses subject to renovation obligations, illustrate the gap between inexpensive acquisition and costly restoration and upkeep. A custodial settlement would decouple maintenance from the need for a large permanent population, becoming a living museum that people can inhabit rather than merely observe.
+
+| Phase | Application |
+|---|---|
+| Patch | Stabilize endangered buildings, record local knowledge and protect existing residents and heritage. |
+| Stage | Restore structures with conservation specialists, test robotic cleaning and maintenance, discreetly upgrade utilities, and pilot voluntary visitor stays. |
+| Release | Open validated, affordable accommodation for families, travelers, remote workers and longer-term residents, with progressively expanded robotic autonomy. |
+
+Humanoid robots and specialized machines could maintain streets, gardens, orchards, accommodation and utilities, assist hospitality, and prepare documented regional recipes. AI could coordinate inventories, maintenance and archives. A floating population could stay for days or months without the village deteriorating during quiet periods. Human custodians, artisans, emergency responders and cultural practitioners remain essential where needed. Cultural traditions should be documented and interpreted with their communities, not invented or represented as authentic by machines.
+
+### 16.1. Low-displacement deployment
+
+Prioritize places with genuine unmet maintenance needs and labor shortages rather than assuming that depopulation means nobody has rights or livelihoods there. Obtain consent and lawful agreements from owners and relevant authorities, protect remaining residents, and offer opportunities to local workers and businesses. Legacy-system deprecation remains outside PSR.
+
+### 16.2. AI proposals
+
+- **Custodial automation:** Use automation to maintain valuable assets that would otherwise be neglected, even when demand fluctuates.
+- **Invisible modernization:** Preserve historic streetscapes and architecture while upgrading safety, sanitation, connectivity and energy systems where conservation rules permit.
+- **Cultural stewardship:** Invite former residents, descendants, artisans and local historians to guide preservation of recipes, dialects, customs and festivals. Distinguish documented tradition from reconstruction.
+- **Affordable hospitality:** Publish transparent total prices, including maintenance, and test family accommodation, longer stays and off-season access without requiring unrelated technological adoption.
+- **Pilot and replicate:** Begin with one or two consenting settlements and compare maintenance costs, safety, heritage integrity, affordability, local economic effects, visitor satisfaction and resource consumption before expanding.
+
+Robotics may reduce recurring labor costs but restoration, equipment, energy, insurance, transport, specialist work and emergency services remain significant. Humanoid autonomy and low-cost operation are hypotheses to validate, not established capabilities. A pilot should include human fallback, fire and structural safety, accessible accommodation, privacy and meaningful exit rights.
+
+**Preserve the past with the tools of the future.**
+
+### Revision note — v0.7
+
+Added custodial cities, robotic heritage villages, floating populations, low-displacement automation and cultural stewardship. Prior sections retained.
