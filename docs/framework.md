@@ -623,3 +623,30 @@ Automation may reduce the importance of labor as a basis for distributing produc
 ### Revision note — v0.11
 
 Added institutional experimentation, economic pluralism, participatory automation and institutional safeguards. Prior sections retained.
+
+
+## 21. Technological abundance and economic convergence
+
+PSR seeks to transform material constraints that make otherwise compatible human objectives difficult to achieve simultaneously. It does not prescribe capitalism, socialism, communism or any other economic system. Private ownership, entrepreneurial incentives, cooperative ownership and broad access to essential goods may coexist.
+
+### 21.1. Scarcity dissolution
+
+Where feasible, reduce the underlying scarcity that generates distributional conflicts rather than treating allocation as the only available solution. For example, AI-assisted pharmaceutical discovery, automated laboratories and manufacturing could reduce the cost of developing and supplying medicines. If a safe and effective treatment becomes broadly affordable, disagreements over its payer may become less consequential. Low marginal manufacturing costs do not necessarily imply low retail prices, low development costs or universal access; validation, intellectual property, regulation, distribution and financing remain relevant.
+
+### 21.2. Ownership and abundance
+
+Distinguish ownership of productive assets from access to their output. Automated enterprises may remain privately, cooperatively or publicly owned while providing increasingly affordable goods and services. Explore voluntary productive-asset participation, competition and interoperable infrastructure to broaden access to automation's benefits. Automation alone does not guarantee distributed ownership, purchasing power, leisure or abundance.
+
+### 21.3. AI proposals: technological convergence and incentive preservation
+
+- **Scarcity-first problem solving:** Examine whether expanding supply, reducing costs or improving resource efficiency can reduce a conflict before treating redistribution as the only solution.
+- **Incentive preservation:** Support sustainable compensation for research, invention, maintenance and risk-taking while testing ways to reduce the total cost of innovation and access.
+- **Abundance with access:** Evaluate actual affordability, availability, quality, ownership concentration and household purchasing power rather than production volume alone.
+- **Economic convergence without ideological consensus:** Seek technologies that advance overlapping welfare, autonomy, ownership and innovation objectives without mandating a political or economic system.
+- **Residual scarcity accounting:** Recognize physical limits, scarce land, energy, specialized services, positional goods and environmental externalities. Continue evaluating allocation and governance where scarcity persists.
+
+**Reduce the scarcity that makes competing objectives conflict.**
+
+### Revision note — v0.12
+
+Added scarcity dissolution, technological abundance, economic convergence, incentive preservation and residual scarcity accounting. Prior sections retained.
