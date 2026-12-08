@@ -558,3 +558,30 @@ Evaluate progress partly by the expansion of meaningful, accessible human option
 ### Revision note — v0.9
 
 Added philosophical foundations, layered progress, frontier-oriented innovation and capability accumulation. Prior sections retained.
+
+
+## 19. Resource-conscious expansion and technological crystallization
+
+Layered progress may raise legitimate concerns about duplicated infrastructure, land use and resource consumption. PSR does not require building a parallel civilization indefinitely. A limited number of experimental settlements can produce both direct benefits for residents and transferable knowledge for existing communities.
+
+### 19.1. Technological crystallization and voluntary back-propagation
+
+Diverse pilots can test technologies, architectural designs and service models, then consolidate validated findings into modular, replicable implementation plans. Existing towns may voluntarily adopt individual successful components without adopting an entire experimental model. Local experiments can therefore generate broadly distributed benefits. Publish evidence, costs, failures, dependencies and adaptation guidance alongside successful designs.
+
+### 19.2. Resource-conscious expansion
+
+Prefer suitable underused assets where feasible: abandoned villages, depopulating towns, vacant buildings, former industrial sites and communities welcoming development. New construction remains an option where justified. Underused land is not necessarily ecologically unimportant or free of ownership claims. Evaluate consent, biodiversity, water, infrastructure, accessibility and lifecycle impacts. PSR neither requires physical expansion nor prescribes legacy-system deprecation.
+
+### 19.3. Geographic liberation
+
+If AI and robotics reduce dependence on geographically concentrated employment, remote settlements may become more attractive and existing housing may be better utilized. This is conditional on access to income, healthcare, connectivity, transportation and essential services; automation alone does not guarantee economic security or reduced resource consumption.
+
+### 19.4. AI proposals: experimental dividend and resource payback
+
+Treat pilots as investments in reusable knowledge. Compare upfront and recurring resource costs against realistic alternatives, including retrofits, and estimate the potential savings from voluntary replication. Account for embodied carbon, energy, water, materials, maintenance, opportunity costs, rebound effects and uncertainty. Use small pilots, shared infrastructure and open modular designs to limit duplication. Expand only when evidence supports the benefits; negative results are also valuable knowledge. Resource payback is a hypothesis to test, not a guaranteed outcome.
+
+**Experiment locally. Crystallize knowledge. Propagate benefits voluntarily.**
+
+### Revision note — v0.10
+
+Added resource-conscious expansion, technological crystallization, voluntary back-propagation, geographic liberation and resource payback. Prior sections retained.
