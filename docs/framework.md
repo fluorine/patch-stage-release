@@ -585,3 +585,41 @@ Treat pilots as investments in reusable knowledge. Compare upfront and recurring
 ### Revision note — v0.10
 
 Added resource-conscious expansion, technological crystallization, voluntary back-propagation, geographic liberation and resource payback. Prior sections retained.
+
+
+## 20. Institutional experimentation and economic pluralism
+
+Experimental settlements can test institutional arrangements as well as physical technologies. PSR does not prescribe a universal economic system. Conventional private enterprise, cooperatives, community land trusts, share-based property tenure and public services may coexist and be combined where compatible.
+
+### 20.1. Existing models as sources of inspiration
+
+| Model | Mechanism worth studying |
+|---|---|
+| Orania, South Africa | Share-block tenure linking company shares to specific property-use rights; study independently of its restrictive ethnocultural membership policies, which PSR does not endorse. |
+| Letchworth Garden City | Property-derived income reinvested in community assets and services. |
+| Mondragón | Federated cooperative enterprises. |
+| Community land trusts | Separation of land and housing ownership, with affordability safeguards. |
+| Credit unions | Member-owned financial services. |
+| Condominiums | Individual ownership combined with shared infrastructure. |
+| Private enterprise | Independent investment, entrepreneurship and competition. |
+
+These examples are inspirations, not endorsements of entire institutional systems. Local law, financial viability, resident consent and nondiscrimination must guide adaptation.
+
+### 20.2. AI proposals
+
+- **Institutional pluralism:** Allow diverse economic and organizational models to coexist.
+- **Institutional modularity:** Combine compatible mechanisms without requiring adoption of their original ideologies.
+- **Institutional crystallization:** Evaluate experiments and publish transferable institutional designs, including failures and contextual limitations.
+- **Participatory automation:** Explore voluntary productive-asset cooperatives through which members collectively own robotics, automated agriculture, energy or manufacturing assets and may benefit through dividends, lower service costs or reinvestment.
+- **Institutional interoperability:** Enable cooperation and portability between settlements with different institutional arrangements.
+- **Anti-capture safeguards:** Protect transferable property rights, meaningful exit, independent dispute resolution, financial transparency, nondiscrimination and access to essential services. Economic ownership must not determine fundamental civil rights.
+
+### 20.3. Productive-asset cooperatives
+
+Automation may reduce the importance of labor as a basis for distributing production income. Voluntary shared ownership of productive assets is one possible additional economic layer, not a mandated replacement for employment, private investment or public assistance. Test capital requirements, operating costs, governance, solvency, distributional outcomes and exit arrangements before scaling. Neither profitability nor universal access is guaranteed.
+
+**Preserve what works. Recombine what is compatible. Experiment with what remains unresolved.**
+
+### Revision note — v0.11
+
+Added institutional experimentation, economic pluralism, participatory automation and institutional safeguards. Prior sections retained.
