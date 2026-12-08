@@ -535,3 +535,26 @@ Evaluate proposals on their merits and seek overlapping benefits across competin
 ### Revision note — v0.8
 
 Added cross-philosophical convergence, technological non-alignment and the distinction between innovation and deployment. Prior sections retained.
+
+
+## 18. Philosophical foundations: layered progress
+
+PSR combines welfare-oriented objectives, conservative implementation and technological ambition. Its utilitarian tendency is to reduce preventable suffering and expand health, longevity and prosperity; this does not imply that aggregate benefits override individual rights or justify coercion. Its conservative tendency concerns continuity, prudence, accumulated knowledge and established liberties rather than partisan alignment or opposition to invention.
+
+### 18.1. The Principle of Layered Progress
+
+Progress is an expanding repertoire of human capabilities, not a mandatory succession of technological regimes. New layers build upon, coexist with or extend beyond older layers. Existing alternatives may evolve or disappear independently, but their deprecation is neither an objective nor within the mandate of PSR. Layering does not require indefinite subsidization or preservation of every system.
+
+### 18.2. Frontier-oriented innovation
+
+Seek underused resources, unmet needs and alternative technical pathways that permit beneficial innovation with less displacement and conflict. Examples include custodial heritage villages, greenfield settlements, advanced recycling and potentially orbital computing or extraterrestrial resource extraction. Such proposals remain subject to feasibility, applicable law, safety, environmental impacts and the rights of others.
+
+### 18.3. AI proposal: capability accumulation
+
+Evaluate progress partly by the expansion of meaningful, accessible human options, not merely by adoption rates or the retirement of predecessors. Assess affordability, interoperability, non-adopter impacts and the costs of maintaining parallel options. Preserve the distinction between welfare as an objective and liberty and safety as constraints. Avoid treating cumulative progress as a guarantee that every innovation is beneficial.
+
+**Conservative means, ambitious ends. Expand the frontier rather than erase the past.**
+
+### Revision note — v0.9
+
+Added philosophical foundations, layered progress, frontier-oriented innovation and capability accumulation. Prior sections retained.
