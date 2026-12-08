@@ -512,3 +512,26 @@ Robotics may reduce recurring labor costs but restoration, equipment, energy, in
 ### Revision note — v0.7
 
 Added custodial cities, robotic heritage villages, floating populations, low-displacement automation and cultural stewardship. Prior sections retained.
+
+
+## 17. Common ground across technological philosophies
+
+PSR is a meta-framework for technological progress, not a requirement to adopt a particular AI ideology. It distinguishes freedom to innovate, freedom to adopt, and freedom not to adopt. Accelerationists may value continued innovation; safety advocates may value calibrated deployment and containment; moderates may value modular adoption; conservatives and skeptics may value continuity of established alternatives; altruists may value reduction of preventable suffering. These are potential areas of convergence, not claims of universal agreement or endorsement. Advocates of development moratoria or unrestricted deployment may still disagree with PSR.
+
+### 17.1. Accelerate invention, calibrate deployment, preserve choice
+
+Development and deployment need not proceed at identical speeds. Pursue beneficial innovation while applying safeguards proportionate to risks, including risks arising during research itself. Expand operational freedom as evidence and competence justify it. Avoid unnecessary involuntary disruption and account for the costs of both delay and premature release.
+
+### 17.2. Technological non-alignment
+
+People need not adopt an entire technological ideology to benefit from particular innovations. Modular alternatives permit individuals to adopt medicine, robotics, education or transportation independently where practical. PSR does not prescribe legacy-system retirement or claim authority over independent governmental, corporate or individual decisions. Within its own initiatives it favors voluntary adoption and discourages coercion, both on grounds of liberty and because coercion can provoke backlash that obstructs beneficial innovation.
+
+### 17.3. AI proposal: convergence without consensus
+
+Evaluate proposals on their merits and seek overlapping benefits across competing philosophies without requiring agreement on a single vision of the future. Record unresolved disagreements, preserve meaningful alternatives and assess non-adopter impacts. Voluntary adoption and public confidence are desirable outcomes, not substitutes for safety evidence or protection of third parties.
+
+**Accelerate invention. Calibrate deployment. Preserve choice.**
+
+### Revision note — v0.8
+
+Added cross-philosophical convergence, technological non-alignment and the distinction between innovation and deployment. Prior sections retained.
